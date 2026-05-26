@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sergio Ruiz — Fotografía</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Karla:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="index.html" class="nav-logo">Sergio Ruiz <span>Fotografía</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Trabajo</a></li>
+    <li><a href="about.html">Sobre mí</a></li>
+    <li><a href="contact.html">Contacto</a></li>
+  </ul>
+</nav>
+
+<main>
+  <section class="hero">
+    <div class="hero-left">
+      <h1>Sergio<br><em>Ruiz</em></h1>
+    </div>
+    <div class="hero-right">
+      <p>
+        <strong>Fotógrafo — Andalucía</strong>
+        Fotodocumental y de viajes.<br>
+        Diez años registrando<br>
+        lo que permanece.
+      </p>
+    </div>
+  </section>
+
+  <div class="filter-bar">
+    <button class="filter-btn active" onclick="filterPhotos('all',this)">Todo</button>
+    <button class="filter-btn" onclick="filterPhotos('documental',this)">Documental</button>
+    <button class="filter-btn" onclick="filterPhotos('viajes',this)">Viajes</button>
+    <button class="filter-btn" onclick="filterPhotos('retrato',this)">Retrato</button>
+    <button class="filter-btn" onclick="filterPhotos('paisaje',this)">Paisaje</button>
+  </div>
+
+  <section class="grid-section">
+    <div class="photo-grid" id="photoGrid">
+
+      <!-- MANTILLAS SERIES (Single entry for the whole series) -->
+      <div class="photo-item" data-cat="retrato" onclick="openLightbox('mantillas')">
+        <img src="assets/mantillas/3.jpg" class="photo-thumb" alt="Serie Mantillas">
+        <div class="photo-overlay">
+          <span class="photo-overlay-title">Mantillas</span>
+          <span class="photo-overlay-cat">Retrato / Serie</span>
+        </div>
+      </div>
+
+      <!-- LOLA, GRANADA -->
+      <div class="photo-item" data-cat="retrato" onclick="openLightbox('lola')">
+        <img src="assets/lola-indigo/198.jpg" class="photo-thumb" alt="Lola, Granada">
+        <div class="photo-overlay">
+          <span class="photo-overlay-title">Lola, Granada</span>
+          <span class="photo-overlay-cat">Retrato</span>
+        </div>
+      </div>
+
+      <!-- SEMANA SANTA, GRANADA -->
+      <div class="photo-item" data-cat="documental" onclick="openLightbox('semana-santa')">
+        <img src="assets/semana-santa/209.jpg" class="photo-thumb" alt="Semana Santa, Granada">
+        <div class="photo-overlay">
+          <span class="photo-overlay-title">Semana Santa, Granada</span>
+          <span class="photo-overlay-cat">documental</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PROXIMAMENTE MESSAGE (Subtle and Centered) -->
+    <div id="proximamenteMsg" style="display: none; text-align: center; padding: 100px 0; opacity: 0.3;">
+      <span style="font-family: var(--serif); font-size: 16px; color: #111; letter-spacing: 0.15em; text-transform: uppercase;">Próximamente</span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Sergio Ruiz Fotografía — Andalucía, España</p>
+  <a href="#" class="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">↑ Inicio</a>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a class="wa-float" href="https://wa.me/34673160250" target="_blank" rel="noopener" title="Contactar por WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" onclick="closeLightbox()">&#215; Cerrar</button>
+  <button class="lightbox-nav prev" onclick="navLightbox(-1)">&#8592;</button>
+  <div class="lightbox-inner">
+    <div class="lightbox-img-container" id="lbImg"></div>
+    <div class="lightbox-info">
+      <h2 id="lbTitle"></h2>
+      <p id="lbLoc"></p>
+    </div>
+  </div>
+  <button class="lightbox-nav next" onclick="navLightbox(1)">&#8594;</button>
+</div>
+
+<script>
+  window.addEventListener('scroll', () => {
+    document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  const galleries = {
+    'mantillas': [
+      { title: 'Mantilla III', loc: 'Andalucía', src: 'assets/mantillas/3.jpg' },
+      { title: 'Mantilla I', loc: 'Andalucía', src: 'assets/mantillas/1.jpg' },
+      { title: 'Mantilla II', loc: 'Andalucía', src: 'assets/mantillas/2.jpg' },
+      { title: 'Mantilla IV', loc: 'Andalucía', src: 'assets/mantillas/4.jpg' },
+      { title: 'Mantilla V', loc: 'Andalucía', src: 'assets/mantillas/5.jpg' },
+      { title: 'Mantilla VII', loc: 'Andalucía', src: 'assets/mantillas/7.jpg' },
+      { title: 'Mantilla VIII', loc: 'Andalucía', src: 'assets/mantillas/8.jpg' },
+      { title: 'Mantilla IX', loc: 'Andalucía', src: 'assets/mantillas/9.jpg' },
+      { title: 'Mantilla XII', loc: 'Andalucía', src: 'assets/mantillas/12.jpg' },
+      { title: 'Mantilla XIV', loc: 'Andalucía', src: 'assets/mantillas/14.jpg' },
+      { title: 'Mantilla XV', loc: 'Andalucía', src: 'assets/mantillas/15.jpg' },
+      { title: 'Mantilla XVI', loc: 'Andalucía', src: 'assets/mantillas/16.jpg' },
+      { title: 'Mantilla XVIII', loc: 'Andalucía', src: 'assets/mantillas/18.jpg' },
+      { title: 'Mantilla XIX', loc: 'Andalucía', src: 'assets/mantillas/19.jpg' },
+      { title: 'Mantilla XX', loc: 'Andalucía', src: 'assets/mantillas/20.jpg' },
+      { title: 'Mantilla XXI', loc: 'Andalucía', src: 'assets/mantillas/21.jpg' },
+      { title: 'Mantilla XXII', loc: 'Andalucía', src: 'assets/mantillas/22.jpg' },
+      { title: 'Mantilla XXIII', loc: 'Andalucía', src: 'assets/mantillas/23.jpg' },
+      { title: 'Mantilla XXX', loc: 'Andalucía', src: 'assets/mantillas/30.jpg' },
+      { title: 'Mantilla XXXII', loc: 'Andalucía', src: 'assets/mantillas/32.jpg' },
+      { title: 'Mantilla XXXIII', loc: 'Andalucía', src: 'assets/mantillas/33.jpg' },
+      { title: 'Mantilla XXXV', loc: 'Andalucía', src: 'assets/mantillas/35.jpg' },
+      { title: 'Mantilla XXXVII', loc: 'Andalucía', src: 'assets/mantillas/37.jpg' },
+      { title: 'Mantilla XLI', loc: 'Andalucía', src: 'assets/mantillas/41.jpg' }
+    ],
+    'lola': [
+      { title: 'Lola, Granada', loc: 'Granada, 2026', src: 'assets/lola-indigo/198.jpg' },
+      { title: 'Lola, Granada', loc: 'Granada, 2026', src: 'assets/lola-indigo/176.jpg' },
+      { title: 'Lola, Granada', loc: 'Granada, 2026', src: 'assets/lola-indigo/178.jpg' },
+      { title: 'Lola, Granada', loc: 'Granada, 2026', src: 'assets/lola-indigo/180.jpg' },
+      { title: 'Lola, Granada', loc: 'Granada, 2026', src: 'assets/lola-indigo/184.jpg' },
+      { title: 'Lola, Granada', loc: 'Granada, 2026', src: 'assets/lola-indigo/193.jpg' },
+      { title: 'Lola, Granada', loc: 'Granada, 2026', src: 'assets/lola-indigo/199.jpg' },
+      { title: 'Lola, Granada', loc: 'Granada, 2026', src: 'assets/lola-indigo/202.jpg' }
+    ],
+    'semana-santa': [
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/209.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/39.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/71.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/73.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/76.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/79.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/101.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/107.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/132.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/139.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/149.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/206.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/208.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/214.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/217.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/218.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/220.jpg' },
+      { title: 'Semana Santa, Granada', loc: 'Granada, 2026', src: 'assets/semana-santa/225.jpg' }
+    ]
+  };
+
+  let activeGallery = [];
+  let current = 0;
+
+  function openLightbox(galleryKey, idx = 0) {
+    activeGallery = galleries[galleryKey] || [];
+    current = idx;
+    updateLightbox();
+    
+    const navs = document.querySelectorAll('.lightbox-nav');
+    navs.forEach(nav => nav.style.display = activeGallery.length > 1 ? 'block' : 'none');
+
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  function navLightbox(dir) {
+    if (activeGallery.length <= 1) return;
+    current = (current + dir + activeGallery.length) % activeGallery.length;
+    updateLightbox();
+  }
+
+  function updateLightbox() {
+    const p = activeGallery[current];
+    if (!p) return;
+    
+    document.getElementById('lbTitle').textContent = p.title;
+    document.getElementById('lbLoc').textContent = p.loc;
+    const lbImg = document.getElementById('lbImg');
+    lbImg.innerHTML = '';
+    if (p.src) {
+      const img = document.createElement('img');
+      img.src = p.src;
+      img.className = 'lightbox-img';
+      img.style.cssText = 'max-width:100%;max-height:76vh;object-fit:contain;display:block;';
+      lbImg.appendChild(img);
+    } else {
+      const placeholder = document.createElement('div');
+      placeholder.className = 'photo-placeholder lightbox-img';
+      placeholder.style.cssText = 'width:600px;max-width:85vw;max-height:76vh;aspect-ratio:3/4;';
+      placeholder.innerHTML = '<span>Imagen en preparación</span>';
+      lbImg.appendChild(placeholder);
+    }
+  }
+
+  document.getElementById('lightbox').addEventListener('click', function(e) {
+    if (e.target === this) closeLightbox();
+  });
+
+  document.addEventListener('keydown', e => {
+    const lb = document.getElementById('lightbox');
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') closeLightbox();
+    if (e.key === 'ArrowLeft') navLightbox(-1);
+    if (e.key === 'ArrowRight') navLightbox(1);
+  });
+
+  function filterPhotos(cat, btn) {
+    document.querySelectorAll('.photo-item').forEach(item => {
+      const itemCats = item.dataset.cat.split(' ');
+      item.style.display = (cat === 'all' || itemCats.includes(cat)) ? '' : 'none';
+    });
+
+    // Handle "Próximamente" message
+    const proximamente = document.getElementById('proximamenteMsg');
+    if (cat === 'viajes' || cat === 'paisaje') {
+      proximamente.style.display = 'block';
+    } else {
+      proximamente.style.display = 'none';
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+  }
+</script>
+</body>
+</html>
